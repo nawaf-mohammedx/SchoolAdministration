@@ -5,6 +5,7 @@ using System.Security.Cryptography.X509Certificates;
 
 class Program
 {
+    static string[][] Students = new string[0][];
     static void Main(string[] args)
     {
       Console.WriteLine("Hello, World!");
@@ -29,7 +30,7 @@ class Program
                 Console.WriteLine("invalid option");
                 break;
         }
-       
+      
         static void AddStudent()
         {
             
@@ -41,10 +42,23 @@ class Program
             string phoneNumber = Console.ReadLine();
             Guid CurrentUserID = Guid.NewGuid();
             Console.WriteLine("CurrentUserID"+ CurrentUserID);
+            string[] newStudent =
+            {
+                CurrentUserID.ToString(),
+                CurrentUserName,
+                age,
+                phoneNumber
+
+            };
+            Array.Resize(ref Students, Students.Length+1);
+            Students[Students.Length-1] = newStudent;
+            Console.WriteLine("Student added successfully!");
+            Console.WriteLine("Student ID: " +CurrentUserID);
+
 
 
         }
-
+        
 
 
      
