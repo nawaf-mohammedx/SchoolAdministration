@@ -17,6 +17,8 @@ class Program
             Console.WriteLine("choose option from the menu below");
             Console.WriteLine("1. Add Student");
             Console.WriteLine("2. View Student");
+            Console.WriteLine("      ");
+
 
 
             switch (Console.ReadLine())
@@ -72,17 +74,28 @@ class Program
 
         static void ViewStudent()
         {
-
-            foreach (string[] Student in Students)
+            if (Students.Length == 0)
             {
-                Console.WriteLine("-------------------");
-                Console.WriteLine("ID: " + Student[0]);
-                Console.WriteLine("Name: " + Student[1]);
-                Console.WriteLine("Age: " + Student[2]);
-                Console.WriteLine("Phone: " + Student[3]);
-            }
+                Console.WriteLine("No students found.");
+                Console.WriteLine("      ");
+                start();
 
-            start();
+            }
+            else
+            {
+                foreach (string[] Student in Students)
+                {
+                    Console.WriteLine("-------------------");
+                    Console.WriteLine("ID: " + Student[0]);
+                    Console.WriteLine("Name: " + Student[1]);
+                    Console.WriteLine("Age: " + Student[2]);
+                    Console.WriteLine("Phone: " + Student[3]);
+                    Console.WriteLine("      ");
+
+                }
+
+                start();
+            }
 
         }
 
