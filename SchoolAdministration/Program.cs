@@ -1,0 +1,55 @@
+﻿
+using System;
+using System.Data;
+using System.Security.Cryptography.X509Certificates;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+      Console.WriteLine("Hello, World!");
+      Console.WriteLine("welcome to School Administration");
+      Console.WriteLine("choose option from the menu below");
+        Console.WriteLine("1. Add Student");
+
+        switch (Console.ReadLine())
+        {
+
+            case "1":
+                Console.WriteLine("you have selected option 1");
+                AddStudent();
+                break;
+            case "2":
+                Console.WriteLine("you have selected option 2");
+                break;
+            case "3":
+                Console.WriteLine("you have selected option 3");
+                break;
+            default:
+                Console.WriteLine("invalid option");
+                break;
+        }
+       
+        static void AddStudent()
+        {
+            
+            Console.WriteLine("please enter student name");
+            string CurrentUserName = Console.ReadLine();
+            Console.WriteLine("please enter agr ");
+            string age = Console.ReadLine();
+            Console.WriteLine("please enter phone number");
+            string phoneNumber = Console.ReadLine();
+            Guid CurrentUserID = Guid.NewGuid();
+            Console.WriteLine("CurrentUserID"+ CurrentUserID);
+
+
+        }
+
+
+
+     
+
+
+
+    }
+}
