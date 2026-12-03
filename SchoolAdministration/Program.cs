@@ -71,7 +71,7 @@ class Program
             Students[Students.Length - 1] = newStudent;
             Console.WriteLine("Student added successfully!");
             Console.WriteLine("Student ID: " + CurrentUserID);
-
+            Console.WriteLine("================================================================");
             start();
 
         }
@@ -99,6 +99,7 @@ class Program
                     Console.WriteLine("      ");
 
                 }
+                Console.WriteLine("================================================================");
 
                 start();
             }
@@ -129,6 +130,7 @@ class Program
             {
                 Console.WriteLine("Student with ID " + idToDelete + " not found.");
             }
+            Console.WriteLine("================================================================");
             start();
 
         }
